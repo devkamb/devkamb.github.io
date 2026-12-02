@@ -1,0 +1,44 @@
+{
+  "name": "Prashanth Kambalapally",
+  "email": "kambalapallyprashanth26@gmail.com",
+  "location": "Ames, Iowa, USA",
+  "github": "https://github.com/devkamb",
+  "linkedin": "https://www.linkedin.com/in/prashanth-kambalapally-53678425b/",
+  "intro": "I’m a Computer Science graduate from Iowa State University with a minor in Applied Artificial Intelligence. My undergraduate research examined how to evaluate LLM-generated code. I’m interested in reliable AI, software systems, and computational approaches to scientific questions.",
+  "research": {
+    "title": "Prompt Engineering and Fine-Tuning for PyTorch-to-JAX Translation on KernelBench",
+    "context": "Iowa State University · COM S 4020 Senior Design · Fall 2025 · Five-person team",
+    "role": "Prompt engineering and experimental evaluation",
+    "overview": "A translated program can look reasonable and still fail. Our team studied how prompt design and fine-tuning affected PyTorch-to-JAX translation, and how an evaluation could reveal the differences.",
+    "contributions": ["Worked on reusable prompt templates and YAML experiment configurations, with AI assistance during development and analysis.", "Compared strict, checklist, guardrail, advanced, and few-shot prompting strategies through Python experiment workflows.", "Reviewed unsuccessful translations involving randomness, control flow, imports, and tensor shapes or types.", "Contributed to methods, results interpretation, limitations, and manuscript preparation. I am the manuscript’s first-listed author; another teammate primarily led fine-tuning."],
+    "results": [
+      {"label":"Checklist","n":150,"score":"0.708","scope":"Smaller evaluation subset"},
+      {"label":"Checklist","n":212,"score":"0.549","scope":"Broader evaluation set"},
+      {"label":"Guardrails","n":212,"score":"0.569","scope":"Broader evaluation set"},
+      {"label":"Reference","n":212,"score":"≈0.696","scope":"Reference evaluation"},
+      {"label":"Fine-tuned model","n":212,"score":"≈0.680","scope":"Training/evaluation overlap"}
+    ],
+    "limitations": ["The 150- and 212-task runs covered different examples; they are not a controlled before-and-after comparison.", "Fine-tuning evaluation overlapped with training examples, so these scores cannot establish generalization to unseen tasks.", "Limited runtime checks cannot prove semantic equivalence, and LLM-based evaluation can introduce judgment bias.", "Difficult tasks performed substantially worse; prompt configurations and evaluation subsets were not always directly comparable."],
+    "learned": "I learned to look behind a summary score: inspect the failed cases, check what the metric includes, and ask whether the comparison supports the conclusion. Those habits are what I want to carry into graduate research.",
+    "repository": "https://github.com/devkamb/LLMs_Generated_code_quality_research/tree/main",
+    "paper": "https://github.com/devkamb/LLMs_Generated_code_quality_research/blob/final_paper/pytorch2jax_publication_package/paper/LLM_s_Code_Translation_research_paper.pdf",
+    "artifacts": "https://github.com/devkamb/LLMs_Generated_code_quality_research/tree/final_paper/pytorch2jax_publication_package",
+    "official": "https://seniord.cs.iastate.edu/2025-Dec-12/"
+  },
+  "projects": [
+    {"slug":"test-automation","title":"Python Test Automation & Failure Analysis","category":"Testing","context":"Python software project","role":"Portfolio project; claims here follow the public repository documentation.","problem":"Repeated tests are only useful when their failures can be traced and compared.","implementation":"The documented framework validates a simulated controller state machine with data-driven cases, repeated regression scripts, structured run logs, and a failure analyzer. It separates the virtual controller, runner, and log analysis.","outcome":"A documented validation workflow with reusable cases and scripts for repeated runs. No industrial deployment or measured reliability gain is claimed.","challenge":"Keep test inputs repeatable and failure summaries specific enough to support debugging.","tools":"Python · JSON · Linux · Bash · Automated testing","url":"https://github.com/devkamb/Projects/tree/main/controller-test-automation-framework"},
+    {"slug":"information-retrieval","title":"Information Retrieval & Search","category":"Algorithms","context":"Python document-search prototype","role":"Technical portfolio project; architecture is documented in the linked repository.","problem":"Find relevant documents without scanning the full collection for every query.","implementation":"Tokenization normalizes text, an inverted index stores postings, and TF-IDF-style scoring ranks matches. Independent documents can be tokenized with a worker pool, followed by deterministic merging and tie-breaking.","outcome":"A command-line retrieval prototype with documented tests for normalization, postings, unknown terms, ranking, and serial/parallel equivalence. No large-scale dataset or retrieval-accuracy claim is made.","challenge":"Preserve the same ranking behavior when changing how document batches are processed.","tools":"Python · Inverted indexes · TF-IDF · Parallel processing","url":"https://github.com/devkamb/information-retrieval-engine"},
+    {"slug":"tutorial-marketplace","title":"Video Tutorial Marketplace","category":"Web systems","context":"COM S 319 · Iowa State University · Spring 2024","role":"Two-person course project with Ryan Johnson. The documentation does not establish component-by-component individual ownership.","problem":"Organize Adobe Premiere Pro and After Effects tutorials in a browsable storefront, with a community listing area.","implementation":"The final documentation describes a React client, Express API routes, and MySQL tables for tutorial categories and users. It includes product listings, community views, and cart/checkout routes and screens.","outcome":"A documented course prototype with interface screenshots and frontend/backend/database architecture. Some screens were unpopulated; production payments and a fully deployed marketplace are not claimed.","challenge":"Connect the interface views to API categories and database records while keeping frontend and backend responsibilities clear.","tools":"React · JavaScript · Node.js · Express · MySQL · CSS · Bootstrap · Tailwind CSS","image":"/assets/marketplace-views.png","imageAlt":"Original tutorial storefront interface screenshots from the COM S 319 final documentation","url":null}
+  ],
+  "experience": [
+    {"title":"Student IT and Front Desk Support","organization":"Iowa State University · Ecology, Evolution, and Organismal Biology","period":"2023–2026","text":"One combined position supporting technical and administrative work: Windows/macOS troubleshooting, software and account support, request documentation, Excel and Outlook workflows, front-desk assistance, and communication with students, faculty, and staff."},
+    {"title":"Data Research Analyst Intern","organization":"Kingland Systems","period":"Summer 2024","text":"Researched organization and entity information, standardized records, checked discrepancies and data quality, and documented updates for downstream review."}
+  ],
+  "education": {"degree":"B.S. in Computer Science","minor":"Applied Artificial Intelligence","institution":"Iowa State University","date":"May 16, 2026","gpa":"3.31 / 4.00","courses":["Introduction to Machine Learning","Principles of Artificial Intelligence","Introduction to Applied AI","Data Structures and Algorithms","Database Management","Operating Systems","Programming Languages","Software Development Practices","Construction of User Interfaces","Matrices and Linear Algebra","Engineering Statistics"]},
+  "skills": [
+    {"title":"Programming & development","text":"Python; JavaScript, SQL, Bash; React, Node.js, Express, REST APIs, HTML/CSS, and MySQL."},
+    {"title":"Data & experimentation","text":"pandas, NumPy, CSV/JSON/JSONL, data processing, automated testing, experiment logging, and evaluation workflows."},
+    {"title":"Working familiarity","text":"C/C++, Docker fundamentals, Linux, Git and GitHub/GitLab, and VS Code."},
+    {"title":"Research exposure","text":"LLMs, prompt engineering, benchmark evaluation, PyTorch-to-JAX translation, and model evaluation methodology. Biological data analysis is a future interest."}
+  ]
+}

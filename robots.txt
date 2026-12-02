@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://devkamb.github.io/sitemap.xml
